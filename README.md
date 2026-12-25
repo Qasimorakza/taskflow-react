@@ -79,7 +79,7 @@ Tasks are saved in browser Local Storage, so they remain available after refresh
 
 ## Author
 
-**Your Name**
+**Qasim Muhammad**
 
 Junior Front-End Developer | React.js Developer
 
